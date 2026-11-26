@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shreyas Shivapuji</title>
     <meta name="description" content="Shreyas Shivapuji: Computer Science at NYU.">
-    <link id="favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%228%22%20fill%3D%22%23111111%22/%3E%3Cg%20font-family%3D%22monospace%22%20fill%3D%22%2339ff14%22%3E%3Ctext%20x%3D%2221%22%20y%3D%2223%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22central%22%3E%E2%89%88%3C/text%3E%3Ctext%20x%3D%2238%22%20y%3D%2235%22%20font-size%3D%2217%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22central%22%3Ec%3C/text%3E%3C/g%3E%3C/svg%3E">
+    <link id="favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%228%22%20fill%3D%22%23111111%22/%3E%3Cg%20font-family%3D%22monospace%22%20font-weight%3D%22bold%22%20fill%3D%22%2339ff14%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22central%22%3E%3Ctext%20x%3D%2224%22%20y%3D%2222%22%20font-size%3D%2238%22%3Es%3C/text%3E%3C/g%3E%3C/svg%3E">
 
     <!-- Dark by default; only a visitor's saved choice of light overrides it.
          Applied before paint to avoid a flash. -->
@@ -204,19 +204,69 @@ emphasis on <strong>provable security</strong> and real-world deployment.</p><p 
     // a border symbol changes (same symbols and timing as the logo) and when
     // the theme switches.
     function animateFavicon() {
-        var config = {"frames": {"dark": ["data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%228%22%20fill%3D%22%23111111%22/%3E%3Cg%20font-family%3D%22monospace%22%20fill%3D%22%2339ff14%22%3E%3Ctext%20x%3D%2221%22%20y%3D%2223%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22central%22%3E%E2%89%88%3C/text%3E%3Ctext%20x%3D%2238%22%20y%3D%2235%22%20font-size%3D%2217%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22central%22%3Ec%3C/text%3E%3C/g%3E%3C/svg%3E", "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%228%22%20fill%3D%22%23111111%22/%3E%3Cg%20font-family%3D%22monospace%22%20fill%3D%22%2339ff14%22%3E%3C/g%3E%3C/svg%3E"], "light": ["data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%228%22%20fill%3D%22%23ffffff%22/%3E%3Cg%20font-family%3D%22monospace%22%20fill%3D%22%230000ee%22%3E%3Ctext%20x%3D%2221%22%20y%3D%2223%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22central%22%3E%E2%89%88%3C/text%3E%3Ctext%20x%3D%2238%22%20y%3D%2235%22%20font-size%3D%2217%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22central%22%3Ec%3C/text%3E%3C/g%3E%3C/svg%3E", "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%228%22%20fill%3D%22%23ffffff%22/%3E%3Cg%20font-family%3D%22monospace%22%20fill%3D%22%230000ee%22%3E%3C/g%3E%3C/svg%3E"]}}, link = document.getElementById('favicon');
+        var config = {"symbol": {"mode": "static", "main": "s", "sub": "", "layout": {"main_x": 24, "main_y": 22, "main_size": 38, "sub_x": 38, "sub_y": 35, "sub_size": 17, "cursor_x": null, "cursor_y": 0}, "colors": {"dark": {"bg": "#111111", "fg": "#39ff14"}, "light": {"bg": "#ffffff", "fg": "#0000ee"}}, "noise_main": ["=", "≠", "≡", "∼", "≃", "≅", "~", "+", "*"], "noise_sub": ["a", "b", "d", "e", "f", "g", "h", "k", "m", "n", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]}}, link = document.getElementById('favicon');
         if (!config || !link) return;
         function isDark() { return document.documentElement.getAttribute('data-theme') === 'dark'; }
 
-        // Blinking symbol: swap between the pre-drawn "on" and "off" frames for
-        // the current theme, about once a second, like a terminal cursor.
-        if (config.frames) {
-            var on = true;
-            function show() { link.href = config.frames[isDark() ? 'dark' : 'light'][on ? 0 : 1]; }
+        // Symbol icon (e.g. ≈ with subscript c). Frames are drawn here with the
+        // same layout numbers build.py uses, so both agree.
+        if (config.symbol) {
+            var sym = config.symbol, lay = sym.layout, state;
+            function escapeXml(ch) {
+                return ch.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            }
+            function symbolSvg(main, sub, cursor) {   // mirrors symbol_favicon_svg() in build.py
+                var c = sym.colors[isDark() ? 'dark' : 'light'], g = '';
+                if (main) g += '<text x="' + lay.main_x + '" y="' + lay.main_y + '" font-size="' + lay.main_size + '">' + escapeXml(main) + '</text>';
+                if (sub) g += '<text x="' + lay.sub_x + '" y="' + lay.sub_y + '" font-size="' + lay.sub_size + '">' + escapeXml(sub) + '</text>';
+                if (cursor && lay.cursor_x) g += '<rect x="' + lay.cursor_x[(main ? 1 : 0) + (sub ? 1 : 0)] + '" y="' + lay.cursor_y + '" width="8" height="4"/>';
+                return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">' +
+                       '<rect width="48" height="48" rx="8" fill="' + c.bg + '"/>' +
+                       '<g font-family="monospace" font-weight="bold" fill="' + c.fg + '" ' +
+                       'text-anchor="middle" dominant-baseline="central">' + g + '</g></svg>';
+            }
+            function show() {
+                link.href = 'data:image/svg+xml,' + encodeURIComponent(symbolSvg(state[0], state[1], state[2]));
+            }
+            state = [sym.main, sym.sub, sym.mode === 'prompt'];
             show();
             new MutationObserver(show).observe(document.documentElement,
                 { attributes: true, attributeFilter: ['data-theme'] });
-            if (!reducedMotion()) setInterval(function () { on = !on; show(); }, 530);
+            if (sym.mode === 'static' || reducedMotion()) return;
+
+            if (sym.mode === 'blink') {   // the whole symbol blinks; the tile stays
+                var on = true;
+                setInterval(function () {
+                    on = !on;
+                    state = on ? [sym.main, sym.sub, false] : ['', '', false];
+                    show();
+                }, 530);
+                return;
+            }
+
+            // "prompt": one ~9 s cycle of [symbol, subscript, cursor, duration ms].
+            function cycle() {
+                var S = [], C = 530, m = sym.main, s = sym.sub, k;
+                function add(a, b, cur, ms) { S.push([a, b, cur, ms]); }
+                for (k = 0; k < 2; k++) { add(m, s, true, C); add(m, s, false, C); }   // cursor blinks
+                for (k = 0; k < 3; k++) {                                               // real or random?
+                    add(pick(sym.noise_main), pick(sym.noise_sub), false, 450);
+                    add(m, s, false, 450);
+                }
+                add(m, s, true, C); add(m, s, false, C); add(m, s, true, C);
+                add(m, '', true, 170);                                                  // backspace...
+                add('', '', true, C); add('', '', false, C); add('', '', true, C); add('', '', false, C);
+                add(m, '', true, 240);                                                  // ...and type again
+                return S;
+            }
+            var steps = cycle(), i = 0;
+            (function next() {
+                if (i >= steps.length) { steps = cycle(); i = 0; }
+                var st = steps[i++];
+                state = [st[0], st[1], st[2]];
+                show();
+                setTimeout(next, st[3]);
+            })();
             return;
         }
 
